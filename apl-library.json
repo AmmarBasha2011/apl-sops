@@ -1,20 +1,20 @@
 {
-  "name": "sops",
-  "package": "sops",
-  "version": "1.0.0",
-  "title": "مكتبة sops — مكتبة sops للغة APL للغة APL",
-  "description": "مكتبة sops للغة APL. كلمات عربية للغة APL تلف حزمة sops.",
-  "entry": "sops_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sops"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sops"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sops"
+ "name": "sops",
+ "package": "sops",
+ "version": "1.0.0",
+ "title": "مكتبة sops للغة APL",
+ "description": "مكتبة sops للغة APL. كلمات عربية للغة APL تلف حزمة sops.",
+ "entry": "sops_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sops"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sops"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sops"
 }
