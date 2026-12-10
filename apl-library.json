@@ -3,7 +3,7 @@
  "package": "sops",
  "version": "1.0.0",
  "title": "مكتبة sops للغة APL",
- "description": "مكتبة sops للغة APL. كلمات عربية للغة APL تلف حزمة sops.",
+ "description": "تعديل الملفات المشفّرة وإدارة مفاتيحها بأسماء عربية: المفاتيح والدوران.",
  "entry": "sops_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
